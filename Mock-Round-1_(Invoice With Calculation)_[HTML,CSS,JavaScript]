@@ -131,7 +131,7 @@
                 <input
                   type="text"
                   id="inv"
-                  value="1001"
+                  value="101"
                   oninput="updatePreview()"
                 />
               </td>
@@ -324,7 +324,7 @@
 
       function resetInvoice() {
         // Invoice number +1
-        let currentInv = parseInt(document.getElementById("inv").value) || 1000;
+        let currentInv = parseInt(document.getElementById("inv").value) || 100;
         document.getElementById("inv").value = currentInv + 1;
 
         // Clear text fields
